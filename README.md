@@ -23,7 +23,7 @@
 
 ## About Us
 
-**GEKKO DIGITAL** is a technology and digital solutions company operating under **GEKKO GROUP**.
+**QbitKernels** is a technology and digital solutions company operating under **GEKKO GROUP**.
 
 We combine technical expertise, innovative thinking, and collaborative problem-solving to transform ideas into practical digital experiences.
 
@@ -154,7 +154,7 @@ We would love to connect and explore how technology can make it happen.
 
 <br/><br/>
 
-**GEKKO DIGITAL**  
+**QbitKernels**  
 *A GEKKO GROUP Company*
 
 **Digital Solutions. Built Better.**
@@ -167,6 +167,6 @@ We would love to connect and explore how technology can make it happen.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFEA,50:155E9A,100:0B1730&height=130&section=footer&animation=fadeIn" width="100%" alt="GEKKO DIGITAL Footer"/>
 
-<sub>© GEKKO DIGITAL. All rights reserved.</sub>
+<sub>© QbitKernels. All rights reserved.</sub>
 
 </div>
